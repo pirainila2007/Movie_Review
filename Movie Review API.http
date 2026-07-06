@@ -1,0 +1,6 @@
+@Movie_Review_API_HostAddress = http://localhost:5163
+
+GET {{Movie_Review_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

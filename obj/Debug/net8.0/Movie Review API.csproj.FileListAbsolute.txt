@@ -1,14 +1,28 @@
+Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.csproj.AssemblyReference.cache
+Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.GeneratedMSBuildEditorConfig.editorconfig
+Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.AssemblyInfoInputs.cache
+Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.AssemblyInfo.cs
+Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.csproj.CoreCompileInputs.cache
+Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.MvcApplicationPartsAssemblyInfo.cs
+Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.MvcApplicationPartsAssemblyInfo.cache
+Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.sourcelink.json
 Z:\UT011527\Movie Review API\bin\Debug\net8.0\appsettings.Development.json
 Z:\UT011527\Movie Review API\bin\Debug\net8.0\appsettings.json
-Z:\UT011527\Movie Review API\bin\Debug\net8.0\Movie Review API.staticwebassets.endpoints.json
 Z:\UT011527\Movie Review API\bin\Debug\net8.0\Movie Review API.exe
 Z:\UT011527\Movie Review API\bin\Debug\net8.0\Movie Review API.deps.json
 Z:\UT011527\Movie Review API\bin\Debug\net8.0\Movie Review API.runtimeconfig.json
 Z:\UT011527\Movie Review API\bin\Debug\net8.0\Movie Review API.dll
 Z:\UT011527\Movie Review API\bin\Debug\net8.0\Movie Review API.pdb
+Z:\UT011527\Movie Review API\bin\Debug\net8.0\AutoMapper.dll
+Z:\UT011527\Movie Review API\bin\Debug\net8.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
 Z:\UT011527\Movie Review API\bin\Debug\net8.0\Azure.Core.dll
 Z:\UT011527\Movie Review API\bin\Debug\net8.0\Azure.Identity.dll
+Z:\UT011527\Movie Review API\bin\Debug\net8.0\BCrypt-Net-Next.dll
+Z:\UT011527\Movie Review API\bin\Debug\net8.0\FluentValidation.dll
+Z:\UT011527\Movie Review API\bin\Debug\net8.0\FluentValidation.AspNetCore.dll
+Z:\UT011527\Movie Review API\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll
 Z:\UT011527\Movie Review API\bin\Debug\net8.0\Humanizer.dll
+Z:\UT011527\Movie Review API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 Z:\UT011527\Movie Review API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
 Z:\UT011527\Movie Review API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
 Z:\UT011527\Movie Review API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
@@ -121,26 +135,20 @@ Z:\UT011527\Movie Review API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Dra
 Z:\UT011527\Movie Review API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
 Z:\UT011527\Movie Review API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
 Z:\UT011527\Movie Review API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
-Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.csproj.AssemblyReference.cache
-Z:\UT011527\Movie Review API\obj\Debug\net8.0\rpswa.dswa.cache.json
-Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.GeneratedMSBuildEditorConfig.editorconfig
-Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.AssemblyInfoInputs.cache
-Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.AssemblyInfo.cs
-Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.csproj.CoreCompileInputs.cache
-Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.MvcApplicationPartsAssemblyInfo.cs
-Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.MvcApplicationPartsAssemblyInfo.cache
-Z:\UT011527\Movie Review API\obj\Debug\net8.0\rjimswa.dswa.cache.json
-Z:\UT011527\Movie Review API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
-Z:\UT011527\Movie Review API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
-Z:\UT011527\Movie Review API\obj\Debug\net8.0\scopedcss\bundle\Movie Review API.styles.css
 Z:\UT011527\Movie Review API\obj\Debug\net8.0\staticwebassets.build.json
-Z:\UT011527\Movie Review API\obj\Debug\net8.0\staticwebassets.build.json.cache
 Z:\UT011527\Movie Review API\obj\Debug\net8.0\staticwebassets.development.json
-Z:\UT011527\Movie Review API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-Z:\UT011527\Movie Review API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+Z:\UT011527\Movie Review API\obj\Debug\net8.0\scopedcss\bundle\Movie Review API.styles.css
 Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Re.86DD089A.Up2Date
 Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.dll
 Z:\UT011527\Movie Review API\obj\Debug\net8.0\refint\Movie Review API.dll
 Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.pdb
 Z:\UT011527\Movie Review API\obj\Debug\net8.0\Movie Review API.genruntimeconfig.cache
 Z:\UT011527\Movie Review API\obj\Debug\net8.0\ref\Movie Review API.dll
+Z:\UT011527\Movie Review API\bin\Debug\net8.0\Movie Review API.staticwebassets.endpoints.json
+Z:\UT011527\Movie Review API\obj\Debug\net8.0\rpswa.dswa.cache.json
+Z:\UT011527\Movie Review API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+Z:\UT011527\Movie Review API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+Z:\UT011527\Movie Review API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+Z:\UT011527\Movie Review API\obj\Debug\net8.0\staticwebassets.build.json.cache
+Z:\UT011527\Movie Review API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+Z:\UT011527\Movie Review API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

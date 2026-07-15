@@ -1,4 +1,5 @@
-﻿namespace MovieReviewAPI.DTOs;
+﻿// DTOs/LoginDto.cs
+namespace MovieReviewAPI.DTOs;
 
 public class LoginDto
 {

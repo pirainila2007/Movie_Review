@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Movie Review API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+896492d4fcd2f6a3655660aaab244c847a1f41a1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Movie Review API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Movie Review API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

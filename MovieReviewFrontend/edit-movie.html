@@ -1,0 +1,151 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Edit Movie — REEL TALK</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+    <header id="site-header"></header>
+
+
+
+    <main class="container">
+
+
+        <section class="card">
+
+
+            <h1>Edit Movie ✏️🎬</h1>
+
+            <p>Update movie information</p>
+
+
+
+            <form id="movie-form">
+
+
+                <div class="field">
+
+                    <label>Movie Title</label>
+
+                    <input type="text"
+                           name="title"
+                           placeholder="Enter movie title"
+                           required>
+
+                </div>
+
+
+
+                <div class="field">
+
+                    <label>Description</label>
+
+<textarea name="description"
+          placeholder="Enter movie description"
+          required></textarea>
+
+                </div>
+
+
+
+                <div class="field">
+
+                    <label>Rating</label>
+
+                    <input type="number"
+                           name="rating"
+                           min="0"
+                           max="10"
+                           step="0.1">
+
+                </div>
+
+
+
+                <div id="movie-form-alert"
+                     class="alert">
+                </div>
+
+
+
+                <div style="display:flex; gap:10px;">
+
+
+                    <button id="movie-form-submit"
+                            class="btn btn-primary"
+                            type="submit">
+
+                        Save Changes
+
+                    </button>
+
+
+
+                    <button id="delete-movie-btn"
+                            class="btn btn-danger"
+                            type="button">
+
+                        Delete Movie
+
+                    </button>
+
+
+                </div>
+
+
+
+            </form>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            © 2026 REEL TALK
+
+        </div>
+
+    </footer>
+
+
+
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/movies.js"></script>
+
+
+
+    <script>
+
+document.addEventListener(
+"DOMContentLoaded",
+initEditMoviePage
+);
+
+    </script>
+
+
+
+</body>
+
+</html>

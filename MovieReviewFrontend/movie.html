@@ -1,0 +1,241 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Movie Details — REEL TALK</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+    <header id="site-header"></header>
+
+
+
+    <main class="container">
+
+
+        <section class="movie-details-hero">
+
+
+            <div class="movie-details">
+
+
+
+                <!-- Movie Information -->
+
+                <div class="movie-hero">
+
+
+                    <div class="movie-poster">
+
+                        <img id="movie-poster"
+                             src="poster.jpg"
+                             alt="Movie Poster">
+
+                    </div>
+
+
+
+                    <div class="movie-info">
+
+
+                        <h1 id="movie-title">
+                            Titanic
+                        </h1>
+
+
+
+                        <div class="rating">
+
+                            ⭐ <span id="movie-rating">
+                                10.0
+                            </span>/10
+
+                        </div>
+
+
+
+                        <p class="tagline"
+                           id="movie-tagline">
+
+                            World best love story ❤️
+
+                        </p>
+
+
+                    </div>
+
+
+
+                </div>
+
+
+
+
+
+                <!-- Rating + Review -->
+
+                <div class="review-container">
+
+
+
+                    <div class="review-box">
+
+
+                        <h2>
+                            ⭐ Rate This Movie
+                        </h2>
+
+
+                        <div id="rate-widget">
+
+                        </div>
+
+
+                        <p id="rate-status"
+                           class="field-hint">
+
+                        </p>
+
+
+
+                    </div>
+
+
+
+
+
+                    <div class="review-box">
+
+
+                        <h2>
+                            ✍️ Write a Review
+                        </h2>
+
+
+                        <div id="review-form-wrap">
+
+                        </div>
+
+
+
+                    </div>
+
+
+
+                </div>
+
+
+
+
+
+            </div>
+
+
+        </section>
+
+
+
+
+
+
+        <!-- Reviews Section -->
+
+
+        <section class="section">
+
+
+            <h2>
+                💬 Reviews
+            </h2>
+
+
+
+            <div id="reviews-list"
+                 class="reviews-list">
+
+
+                <p class="field-hint">
+
+                    Loading reviews...
+
+                </p>
+
+
+            </div>
+
+
+
+        </section>
+
+
+
+
+
+    </main>
+
+
+
+
+
+
+    <footer class="site-footer">
+
+
+        <div class="container">
+
+            © 2026 REEL TALK 🎬
+
+        </div>
+
+
+    </footer>
+
+
+
+
+
+
+
+    <script src="js/api.js"></script>
+
+    <script src="js/auth.js"></script>
+
+    <script src="js/main.js"></script>
+
+    <script src="js/movies.js"></script>
+
+    <script src="js/review.js"></script>
+
+
+
+    <script>
+
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            function () {
+
+                initMovieDetailPage();
+
+            }
+        );
+
+
+    </script>
+
+
+
+</body>
+
+
+</html>

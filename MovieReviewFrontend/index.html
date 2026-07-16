@@ -1,0 +1,142 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>REEL TALK - Movies</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header id="site-header"></header>
+
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>🎬 REEL TALK</h1>
+            <p>Discover movies and share your reviews</p>
+        </section>
+        <button id="themeBtn" class="theme-btn">
+            🌙
+        </button>
+
+        <section class="section">
+
+            <div class="section-head">
+
+                <h2>Movies</h2>
+
+                <form id="search-form">
+
+                    <input id="search-input"
+                           type="text"
+                           placeholder="Search movies...">
+
+                    <button class="btn btn-primary">
+                        Search
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <div class="filters">
+
+                <select id="sort-select">
+
+                    <option value="">
+                        Sort by
+                    </option>
+
+                    <option value="rating">
+                        Highest Rating
+                    </option>
+
+                    <option value="title">
+                        Title
+                    </option>
+
+                </select>
+
+
+
+                <select id="min-rating-select">
+
+                    <option value="">
+                        Minimum Rating
+                    </option>
+
+                    <option value="8">
+                        8+
+                    </option>
+
+                    <option value="6">
+                        6+
+                    </option>
+
+                    <option value="4">
+                        4+
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+            <div id="movie-grid"
+                 class="movie-grid">
+
+            </div>
+
+
+            <div id="pagination"
+                 class="pagination">
+
+            </div>
+
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <footer class="site-footer">
+
+        <div class="container">
+            © 2026 REEL TALK
+        </div>
+
+    </footer>
+
+
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/reviews.js"></script>
+    <script src="js/movies.js"></script>
+
+
+    <script>
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            initHomePage
+        );
+
+    </script>
+
+
+</body>
+
+</html>

@@ -3,72 +3,84 @@
   "WorkspaceRootPath": "Z:\\UT011527\\Movie Review API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\moviereviewfrontend\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:moviereviewfrontend\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\moviereviewfrontend\\movie.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:moviereviewfrontend\\movie.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\moviereviewfrontend\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:moviereviewfrontend\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\moviereviewfrontend\\js\\movies.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:moviereviewfrontend\\js\\movies.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\dtos\\refreshtokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:dtos\\refreshtokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\moviereviewfrontend\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:moviereviewfrontend\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\moviereviewfrontend\\profile.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:moviereviewfrontend\\profile.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\moviereviewfrontend\\add-movie.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:moviereviewfrontend\\add-movie.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\moviereviewfrontend\\edit-movie.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:moviereviewfrontend\\edit-movie.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\moviereviewfrontend\\js\\reviews.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:moviereviewfrontend\\js\\reviews.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\moviereviewfrontend\\js\\api.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:moviereviewfrontend\\js\\api.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\moviereviewfrontend\\js\\auth.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:moviereviewfrontend\\js\\auth.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\moviereviewfrontend\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:moviereviewfrontend\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\models\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:models\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\moviereviewfrontend\\register.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:moviereviewfrontend\\register.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\repositories\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:repositories\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\repositories\\ratingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:repositories\\ratingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\movie review api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:movie review api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\models\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:models\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -119,16 +131,16 @@
       "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:services\\imovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\repositories\\reviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:repositories\\reviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\repositories\\ratingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:repositories\\ratingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\repositories\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:repositories\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\repositories\\ireviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -163,6 +175,10 @@
       "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\dtos\\refreshtokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:dtos\\refreshtokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\dtos\\ratingresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:dtos\\ratingresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -183,8 +199,28 @@
       "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:dtos\\moviecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -195,15 +231,31 @@
       "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:controllers\\ratingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\migrations\\20260713072052_addrefreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:migrations\\20260713072052_addrefreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\movie review api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|solutionrelative:movie review api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{58DFE95F-87B0-46B2-BAF0-421B2A4700B4}|Movie Review API.csproj|z:\\ut011527\\movie review api\\movie review api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
@@ -233,414 +285,205 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "IUserRepository.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Repositories\\IUserRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\IUserRepository.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Repositories\\IUserRepository.cs",
-              "RelativeToolTip": "Repositories\\IUserRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T05:15:55.807Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MoviesController.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Controllers\\MoviesController.cs",
-              "RelativeDocumentMoniker": "Controllers\\MoviesController.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Controllers\\MoviesController.cs",
-              "RelativeToolTip": "Controllers\\MoviesController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHUAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T06:40:07.399Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ExceptionMiddleware.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Middleware\\ExceptionMiddleware.cs",
-              "RelativeDocumentMoniker": "Middleware\\ExceptionMiddleware.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Middleware\\ExceptionMiddleware.cs",
-              "RelativeToolTip": "Middleware\\ExceptionMiddleware.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAIwB4AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T04:56:09.722Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "UserRepository.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Repositories\\UserRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\UserRepository.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Repositories\\UserRepository.cs",
-              "RelativeToolTip": "Repositories\\UserRepository.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAADwvzIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T05:16:08.648Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "IAuthService.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\IAuthService.cs",
-              "RelativeDocumentMoniker": "Services\\IAuthService.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\IAuthService.cs",
-              "RelativeToolTip": "Services\\IAuthService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T04:32:33.075Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "AuthService.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\AuthService.cs",
-              "RelativeDocumentMoniker": "Services\\AuthService.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\AuthService.cs",
-              "RelativeToolTip": "Services\\AuthService.cs",
-              "ViewState": "AgIAANoAAAAAAAAAAAAowAUBAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T04:34:59.363Z",
+              "Title": "style.css",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\css\\style.css",
+              "RelativeDocumentMoniker": "MovieReviewFrontend\\css\\style.css",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\css\\style.css",
+              "RelativeToolTip": "MovieReviewFrontend\\css\\style.css",
+              "ViewState": "AgIAAF0CAAAAAAAAAAAuwIkCAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-07-16T05:31:45.332Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "RefreshTokenDto.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\RefreshTokenDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\RefreshTokenDto.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\RefreshTokenDto.cs",
-              "RelativeToolTip": "DTOs\\RefreshTokenDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-14T07:41:20.789Z",
+              "Title": "main.js",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\js\\main.js",
+              "RelativeDocumentMoniker": "MovieReviewFrontend\\js\\main.js",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\js\\main.js",
+              "RelativeToolTip": "MovieReviewFrontend\\js\\main.js",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAswMAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-07-16T05:25:19.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "movie.html",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\movie.html",
+              "RelativeDocumentMoniker": "MovieReviewFrontend\\movie.html",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\movie.html",
+              "RelativeToolTip": "MovieReviewFrontend\\movie.html",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-07-16T05:11:08.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.html",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\index.html",
+              "RelativeDocumentMoniker": "MovieReviewFrontend\\index.html",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\index.html",
+              "RelativeToolTip": "MovieReviewFrontend\\index.html",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-07-16T05:18:18.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "movies.js",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\js\\movies.js",
+              "RelativeDocumentMoniker": "MovieReviewFrontend\\js\\movies.js",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\js\\movies.js",
+              "RelativeToolTip": "MovieReviewFrontend\\js\\movies.js",
+              "ViewState": "AgIAADYCAAAAAAAAAAAkwFcCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-07-16T05:09:33.061Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "LoginResponseDto.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\LoginResponseDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\LoginResponseDto.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\LoginResponseDto.cs",
-              "RelativeToolTip": "DTOs\\LoginResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-14T06:58:44.078Z",
+              "Title": "profile.html",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\profile.html",
+              "RelativeDocumentMoniker": "MovieReviewFrontend\\profile.html",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\profile.html",
+              "RelativeToolTip": "MovieReviewFrontend\\profile.html",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAAHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-07-16T06:46:10.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "add-movie.html",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\add-movie.html",
+              "RelativeDocumentMoniker": "MovieReviewFrontend\\add-movie.html",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\add-movie.html",
+              "RelativeToolTip": "MovieReviewFrontend\\add-movie.html",
+              "ViewState": "AgIAABoAAAAAAAAAAAAuwHwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-07-16T05:19:40.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "edit-movie.html",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\edit-movie.html",
+              "RelativeDocumentMoniker": "MovieReviewFrontend\\edit-movie.html",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\edit-movie.html",
+              "RelativeToolTip": "MovieReviewFrontend\\edit-movie.html",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAI4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-07-16T05:19:50.394Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "Controllers\\AuthController.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAowDkAAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T05:13:21.422Z",
+              "Title": "reviews.js",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\js\\reviews.js",
+              "RelativeDocumentMoniker": "MovieReviewFrontend\\js\\reviews.js",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\js\\reviews.js",
+              "RelativeToolTip": "MovieReviewFrontend\\js\\reviews.js",
+              "ViewState": "AgIAAGgAAAAAAAAAAADwv44AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-07-16T05:25:32.121Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "Program.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAN4AAAAAAAAAAAAowP0AAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T03:40:10.369Z",
+              "Title": "api.js",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\js\\api.js",
+              "RelativeDocumentMoniker": "MovieReviewFrontend\\js\\api.js",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\js\\api.js",
+              "RelativeToolTip": "MovieReviewFrontend\\js\\api.js",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAHEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-07-16T05:07:42.326Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-07-12T05:38:11.777Z",
+              "Title": "auth.js",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\js\\auth.js",
+              "RelativeDocumentMoniker": "MovieReviewFrontend\\js\\auth.js",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\js\\auth.js",
+              "RelativeToolTip": "MovieReviewFrontend\\js\\auth.js",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwLEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-07-16T05:08:00.421Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "Data\\AppDbContext.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAowEUAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T04:22:01.445Z",
+              "Title": "login.html",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\login.html",
+              "RelativeDocumentMoniker": "MovieReviewFrontend\\login.html",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\login.html",
+              "RelativeToolTip": "MovieReviewFrontend\\login.html",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAuwIgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-07-16T05:18:33.449Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "RefreshToken.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Models\\RefreshToken.cs",
-              "RelativeDocumentMoniker": "Models\\RefreshToken.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Models\\RefreshToken.cs",
-              "RelativeToolTip": "Models\\RefreshToken.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T07:19:40.513Z",
+              "Title": "register.html",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\register.html",
+              "RelativeDocumentMoniker": "MovieReviewFrontend\\register.html",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\MovieReviewFrontend\\register.html",
+              "RelativeToolTip": "MovieReviewFrontend\\register.html",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAuwJYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-07-16T05:19:18.796Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "Rating.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Models\\Rating.cs",
-              "RelativeDocumentMoniker": "Models\\Rating.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Models\\Rating.cs",
-              "RelativeToolTip": "Models\\Rating.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T04:21:41.016Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Review.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Models\\Review.cs",
-              "RelativeDocumentMoniker": "Models\\Review.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Models\\Review.cs",
-              "RelativeToolTip": "Models\\Review.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T06:53:32.293Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
               "Title": "Movie.cs",
               "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Models\\Movie.cs",
               "RelativeDocumentMoniker": "Models\\Movie.cs",
               "ToolTip": "Z:\\UT011527\\Movie Review API\\Models\\Movie.cs",
               "RelativeToolTip": "Models\\Movie.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-12T06:53:49.499Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "User.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Models\\User.cs",
-              "RelativeDocumentMoniker": "Models\\User.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Models\\User.cs",
-              "RelativeToolTip": "Models\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T06:54:09.548Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "MovieCreateDtoValidator.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Validators\\MovieCreateDtoValidator.cs",
-              "RelativeDocumentMoniker": "Validators\\MovieCreateDtoValidator.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Validators\\MovieCreateDtoValidator.cs",
-              "RelativeToolTip": "Validators\\MovieCreateDtoValidator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T05:38:05.551Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "ReviewCreateDtoValidator.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Validators\\ReviewCreateDtoValidator.cs",
-              "RelativeDocumentMoniker": "Validators\\ReviewCreateDtoValidator.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Validators\\ReviewCreateDtoValidator.cs",
-              "RelativeToolTip": "Validators\\ReviewCreateDtoValidator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T05:38:32.037Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "MappingProfile.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Mappings\\MappingProfile.cs",
-              "RelativeDocumentMoniker": "Mappings\\MappingProfile.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Mappings\\MappingProfile.cs",
-              "RelativeToolTip": "Mappings\\MappingProfile.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T04:00:09.344Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "UserService.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\UserService.cs",
-              "RelativeDocumentMoniker": "Services\\UserService.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\UserService.cs",
-              "RelativeToolTip": "Services\\UserService.cs",
-              "ViewState": "AgIAAGYAAAAAAAAAAAAIwIwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T05:16:45.924Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "IUserService.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\IUserService.cs",
-              "RelativeDocumentMoniker": "Services\\IUserService.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\IUserService.cs",
-              "RelativeToolTip": "Services\\IUserService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T05:16:32.278Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "ReviewService.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\ReviewService.cs",
-              "RelativeDocumentMoniker": "Services\\ReviewService.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\ReviewService.cs",
-              "RelativeToolTip": "Services\\ReviewService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwCAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T04:39:55.609Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "IReviewService.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\IReviewService.cs",
-              "RelativeDocumentMoniker": "Services\\IReviewService.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\IReviewService.cs",
-              "RelativeToolTip": "Services\\IReviewService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T04:39:18.15Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "appsettings.Development.json",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\appsettings.Development.json",
-              "RelativeToolTip": "appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-07-12T06:06:04.758Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "RatingService.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\RatingService.cs",
-              "RelativeDocumentMoniker": "Services\\RatingService.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\RatingService.cs",
-              "RelativeToolTip": "Services\\RatingService.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAIwD0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-14T10:55:53.882Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "IRatingService.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\IRatingService.cs",
-              "RelativeDocumentMoniker": "Services\\IRatingService.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\IRatingService.cs",
-              "RelativeToolTip": "Services\\IRatingService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-14T10:53:55.258Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "MovieService.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\MovieService.cs",
-              "RelativeDocumentMoniker": "Services\\MovieService.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\MovieService.cs",
-              "RelativeToolTip": "Services\\MovieService.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAA9wEYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T06:28:08.11Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "IMovieService.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\IMovieService.cs",
-              "RelativeDocumentMoniker": "Services\\IMovieService.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\IMovieService.cs",
-              "RelativeToolTip": "Services\\IMovieService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T06:27:52.165Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "ReviewRepository.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Repositories\\ReviewRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\ReviewRepository.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Repositories\\ReviewRepository.cs",
-              "RelativeToolTip": "Repositories\\ReviewRepository.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAIwE4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T04:38:11.618Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "RatingRepository.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Repositories\\RatingRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\RatingRepository.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Repositories\\RatingRepository.cs",
-              "RelativeToolTip": "Repositories\\RatingRepository.cs",
+              "DocumentIndex": 14,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "Middleware\\ExceptionMiddleware.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAIwC8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-14T10:53:29.44Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-13T04:56:09.722Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 15,
               "Title": "MovieRepository.cs",
               "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Repositories\\MovieRepository.cs",
               "RelativeDocumentMoniker": "Repositories\\MovieRepository.cs",
@@ -648,270 +491,83 @@
               "RelativeToolTip": "Repositories\\MovieRepository.cs",
               "ViewState": "AgIAACwAAAAAAAAAAAAIwFIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T06:26:11.78Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-12T06:26:11.78Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "IReviewRepository.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Repositories\\IReviewRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\IReviewRepository.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Repositories\\IReviewRepository.cs",
-              "RelativeToolTip": "Repositories\\IReviewRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "DocumentIndex": 23,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Mappings\\MappingProfile.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T04:37:35.06Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-13T04:00:09.344Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "IRatingRepository.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Repositories\\IRatingRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\IRatingRepository.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Repositories\\IRatingRepository.cs",
-              "RelativeToolTip": "Repositories\\IRatingRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "DocumentIndex": 16,
+              "Title": "RatingRepository.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Repositories\\RatingRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\RatingRepository.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Repositories\\RatingRepository.cs",
+              "RelativeToolTip": "Repositories\\RatingRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwB8AAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-14T10:53:08.208Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-14T10:53:29.44Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "IMovieRepository.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Repositories\\IMovieRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\IMovieRepository.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Repositories\\IMovieRepository.cs",
-              "RelativeToolTip": "Repositories\\IMovieRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "DocumentIndex": 24,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Services\\UserService.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\UserService.cs",
+              "RelativeToolTip": "Services\\UserService.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAIwIwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T06:22:58.888Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-12T05:16:45.924Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "UpdateReviewRequestDto.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\UpdateReviewRequestDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\UpdateReviewRequestDto.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\UpdateReviewRequestDto.cs",
-              "RelativeToolTip": "DTOs\\UpdateReviewRequestDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAcAAAABAAAAAAAAAA==",
+              "DocumentIndex": 18,
+              "Title": "Rating.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Models\\Rating.cs",
+              "RelativeDocumentMoniker": "Models\\Rating.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Models\\Rating.cs",
+              "RelativeToolTip": "Models\\Rating.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-14T10:52:35.177Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-12T04:21:41.016Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "ReviewResponseDto.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\ReviewResponseDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\ReviewResponseDto.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\ReviewResponseDto.cs",
-              "RelativeToolTip": "DTOs\\ReviewResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "DocumentIndex": 25,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "Services\\IUserService.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\IUserService.cs",
+              "RelativeToolTip": "Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T06:59:12.773Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-12T05:16:32.278Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "ReviewDto.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\ReviewDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\ReviewDto.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\ReviewDto.cs",
-              "RelativeToolTip": "DTOs\\ReviewDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "DocumentIndex": 26,
+              "Title": "ReviewService.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\ReviewService.cs",
+              "RelativeDocumentMoniker": "Services\\ReviewService.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\ReviewService.cs",
+              "RelativeToolTip": "Services\\ReviewService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwCAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T05:29:55.14Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-12T04:39:55.609Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "ReviewCreateDto.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\ReviewCreateDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\ReviewCreateDto.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\ReviewCreateDto.cs",
-              "RelativeToolTip": "DTOs\\ReviewCreateDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T06:58:57.014Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "RegisterDto.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\RegisterDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\RegisterDto.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\RegisterDto.cs",
-              "RelativeToolTip": "DTOs\\RegisterDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-15T03:38:30.455Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "RatingResponseDto.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\RatingResponseDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\RatingResponseDto.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\RatingResponseDto.cs",
-              "RelativeToolTip": "DTOs\\RatingResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-14T10:52:13.466Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "RatingRequestDto.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\RatingRequestDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\RatingRequestDto.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\RatingRequestDto.cs",
-              "RelativeToolTip": "DTOs\\RatingRequestDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-14T10:51:51.781Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "MoviePaginationDto.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\MoviePaginationDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\MoviePaginationDto.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\MoviePaginationDto.cs",
-              "RelativeToolTip": "DTOs\\MoviePaginationDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T06:01:38.393Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "MovieDto.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\MovieDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\MovieDto.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\MovieDto.cs",
-              "RelativeToolTip": "DTOs\\MovieDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T05:27:36.558Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "MovieCreateDto.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\MovieCreateDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\MovieCreateDto.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\MovieCreateDto.cs",
-              "RelativeToolTip": "DTOs\\MovieCreateDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T04:04:28.128Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "LoginDto.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\LoginDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\LoginDto.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\LoginDto.cs",
-              "RelativeToolTip": "DTOs\\LoginDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-15T03:37:36.718Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "ReviewsController.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Controllers\\ReviewsController.cs",
-              "RelativeDocumentMoniker": "Controllers\\ReviewsController.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Controllers\\ReviewsController.cs",
-              "RelativeToolTip": "Controllers\\ReviewsController.cs",
-              "ViewState": "AgIAAJoAAAAAAAAAAAAIwMAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T07:20:30.746Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 47,
-              "Title": "RatingsController.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Controllers\\RatingsController.cs",
-              "RelativeDocumentMoniker": "Controllers\\RatingsController.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Controllers\\RatingsController.cs",
-              "RelativeToolTip": "Controllers\\RatingsController.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAIwCcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-14T10:56:50.755Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 48,
-              "Title": "Microsoft.Common.CurrentVersion.targets",
-              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "ViewState": "AgIAAKUTAAAAAAAAAAAAwOQTAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2026-07-14T09:32:24.105Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 55,
-              "Title": "20260714072109_AddRefreshTokenFields.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Migrations\\20260714072109_AddRefreshTokenFields.cs",
-              "RelativeDocumentMoniker": "Migrations\\20260714072109_AddRefreshTokenFields.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Migrations\\20260714072109_AddRefreshTokenFields.cs",
-              "RelativeToolTip": "Migrations\\20260714072109_AddRefreshTokenFields.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-14T07:21:09.294Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 49,
-              "Title": "20260713072052_AddRefreshToken.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Migrations\\20260713072052_AddRefreshToken.cs",
-              "RelativeDocumentMoniker": "Migrations\\20260713072052_AddRefreshToken.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Migrations\\20260713072052_AddRefreshToken.cs",
-              "RelativeToolTip": "Migrations\\20260713072052_AddRefreshToken.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T07:20:52.517Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 54,
-              "Title": "20260713070006_AddUserRole.cs",
-              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Migrations\\20260713070006_AddUserRole.cs",
-              "RelativeDocumentMoniker": "Migrations\\20260713070006_AddUserRole.cs",
-              "ToolTip": "Z:\\UT011527\\Movie Review API\\Migrations\\20260713070006_AddUserRole.cs",
-              "RelativeToolTip": "Migrations\\20260713070006_AddUserRole.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T07:00:07.087Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 17,
               "Title": "Movie Review API.csproj",
               "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Movie Review API.csproj",
               "RelativeDocumentMoniker": "Movie Review API.csproj",
@@ -919,12 +575,525 @@
               "RelativeToolTip": "Movie Review API.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-07-13T04:55:07.212Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-13T04:55:07.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MovieCreateDtoValidator.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Validators\\MovieCreateDtoValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\MovieCreateDtoValidator.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Validators\\MovieCreateDtoValidator.cs",
+              "RelativeToolTip": "Validators\\MovieCreateDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T05:38:05.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ReviewCreateDtoValidator.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Validators\\ReviewCreateDtoValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\ReviewCreateDtoValidator.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Validators\\ReviewCreateDtoValidator.cs",
+              "RelativeToolTip": "Validators\\ReviewCreateDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T05:38:32.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-12T05:38:11.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-12T06:06:04.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IReviewService.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\IReviewService.cs",
+              "RelativeDocumentMoniker": "Services\\IReviewService.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\IReviewService.cs",
+              "RelativeToolTip": "Services\\IReviewService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T04:39:18.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RatingService.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\RatingService.cs",
+              "RelativeDocumentMoniker": "Services\\RatingService.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\RatingService.cs",
+              "RelativeToolTip": "Services\\RatingService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAIwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T10:55:53.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IRatingService.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\IRatingService.cs",
+              "RelativeDocumentMoniker": "Services\\IRatingService.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\IRatingService.cs",
+              "RelativeToolTip": "Services\\IRatingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T10:53:55.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MovieService.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\MovieService.cs",
+              "RelativeDocumentMoniker": "Services\\MovieService.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\MovieService.cs",
+              "RelativeToolTip": "Services\\MovieService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T06:28:08.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IMovieService.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\IMovieService.cs",
+              "RelativeDocumentMoniker": "Services\\IMovieService.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\IMovieService.cs",
+              "RelativeToolTip": "Services\\IMovieService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T06:27:52.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\UserRepository.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAwwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T05:16:08.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ReviewRepository.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Repositories\\ReviewRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ReviewRepository.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Repositories\\ReviewRepository.cs",
+              "RelativeToolTip": "Repositories\\ReviewRepository.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAIwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T04:38:11.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IUserRepository.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T05:15:55.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IReviewRepository.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Repositories\\IReviewRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IReviewRepository.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Repositories\\IReviewRepository.cs",
+              "RelativeToolTip": "Repositories\\IReviewRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T04:37:35.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IRatingRepository.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Repositories\\IRatingRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IRatingRepository.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Repositories\\IRatingRepository.cs",
+              "RelativeToolTip": "Repositories\\IRatingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T10:53:08.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IMovieRepository.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Repositories\\IMovieRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IMovieRepository.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Repositories\\IMovieRepository.cs",
+              "RelativeToolTip": "Repositories\\IMovieRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T06:22:58.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UpdateReviewRequestDto.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\UpdateReviewRequestDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\UpdateReviewRequestDto.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\UpdateReviewRequestDto.cs",
+              "RelativeToolTip": "DTOs\\UpdateReviewRequestDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T10:52:35.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ReviewResponseDto.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\ReviewResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\ReviewResponseDto.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\ReviewResponseDto.cs",
+              "RelativeToolTip": "DTOs\\ReviewResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T06:59:12.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ReviewDto.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\ReviewDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\ReviewDto.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\ReviewDto.cs",
+              "RelativeToolTip": "DTOs\\ReviewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T05:29:55.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ReviewCreateDto.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\ReviewCreateDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\ReviewCreateDto.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\ReviewCreateDto.cs",
+              "RelativeToolTip": "DTOs\\ReviewCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T06:58:57.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\RegisterDto.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T03:38:30.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "RatingResponseDto.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\RatingResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\RatingResponseDto.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\RatingResponseDto.cs",
+              "RelativeToolTip": "DTOs\\RatingResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T10:52:13.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "RatingRequestDto.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\RatingRequestDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\RatingRequestDto.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\RatingRequestDto.cs",
+              "RelativeToolTip": "DTOs\\RatingRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T10:51:51.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "RefreshTokenDto.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\RefreshTokenDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\RefreshTokenDto.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\RefreshTokenDto.cs",
+              "RelativeToolTip": "DTOs\\RefreshTokenDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T07:41:20.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "MoviePaginationDto.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\MoviePaginationDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\MoviePaginationDto.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\MoviePaginationDto.cs",
+              "RelativeToolTip": "DTOs\\MoviePaginationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T06:01:38.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "MovieDto.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\MovieDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\MovieDto.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\MovieDto.cs",
+              "RelativeToolTip": "DTOs\\MovieDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T05:27:36.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "MovieCreateDto.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\MovieCreateDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\MovieCreateDto.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\MovieCreateDto.cs",
+              "RelativeToolTip": "DTOs\\MovieCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T04:04:28.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\LoginResponseDto.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\LoginResponseDto.cs",
+              "RelativeToolTip": "DTOs\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T06:58:44.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\LoginDto.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T03:37:36.718Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 52,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Models\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "Models\\RefreshToken.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Models\\RefreshToken.cs",
+              "RelativeToolTip": "Models\\RefreshToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:19:40.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "User.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T06:54:09.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Review.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "Models\\Review.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Models\\Review.cs",
+              "RelativeToolTip": "Models\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T06:53:32.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T04:22:01.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ReviewsController.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Controllers\\ReviewsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReviewsController.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Controllers\\ReviewsController.cs",
+              "RelativeToolTip": "Controllers\\ReviewsController.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAIwMAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T07:20:30.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "RatingsController.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Controllers\\RatingsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RatingsController.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Controllers\\RatingsController.cs",
+              "RelativeToolTip": "Controllers\\RatingsController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T10:56:50.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAIwEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T05:13:21.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "MoviesController.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Controllers\\MoviesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MoviesController.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Controllers\\MoviesController.cs",
+              "RelativeToolTip": "Controllers\\MoviesController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAIwHgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T06:40:07.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Program.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAIwKkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T03:40:10.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAKUTAAAAAAAAAAAAwOQTAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-07-14T09:32:24.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "20260714072109_AddRefreshTokenFields.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Migrations\\20260714072109_AddRefreshTokenFields.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260714072109_AddRefreshTokenFields.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Migrations\\20260714072109_AddRefreshTokenFields.cs",
+              "RelativeToolTip": "Migrations\\20260714072109_AddRefreshTokenFields.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T07:21:09.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\AuthService.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\AuthService.cs",
+              "RelativeToolTip": "Services\\AuthService.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAQwFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T04:34:59.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Services\\IAuthService.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T04:32:33.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "20260713072052_AddRefreshToken.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Migrations\\20260713072052_AddRefreshToken.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260713072052_AddRefreshToken.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Migrations\\20260713072052_AddRefreshToken.cs",
+              "RelativeToolTip": "Migrations\\20260713072052_AddRefreshToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:20:52.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "20260713070006_AddUserRole.cs",
+              "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Migrations\\20260713070006_AddUserRole.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260713070006_AddUserRole.cs",
+              "ToolTip": "Z:\\UT011527\\Movie Review API\\Migrations\\20260713070006_AddUserRole.cs",
+              "RelativeToolTip": "Migrations\\20260713070006_AddUserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:00:07.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
               "Title": "20260712065544_AddReviewRelationship.cs",
               "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Migrations\\20260712065544_AddReviewRelationship.cs",
               "RelativeDocumentMoniker": "Migrations\\20260712065544_AddReviewRelationship.cs",
@@ -932,12 +1101,11 @@
               "RelativeToolTip": "Migrations\\20260712065544_AddReviewRelationship.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T06:55:44.287Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-12T06:55:44.287Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 64,
               "Title": "Movie Review API.http",
               "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Movie Review API.http",
               "RelativeDocumentMoniker": "Movie Review API.http",
@@ -945,12 +1113,11 @@
               "RelativeToolTip": "Movie Review API.http",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
-              "WhenOpened": "2026-07-12T06:07:27.638Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-12T06:07:27.638Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 66,
               "Title": "20260712045610_InitialCreate.cs",
               "DocumentMoniker": "Z:\\UT011527\\Movie Review API\\Migrations\\20260712045610_InitialCreate.cs",
               "RelativeDocumentMoniker": "Migrations\\20260712045610_InitialCreate.cs",
@@ -958,8 +1125,7 @@
               "RelativeToolTip": "Migrations\\20260712045610_InitialCreate.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T04:56:10.784Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-12T04:56:10.784Z"
             }
           ]
         }
